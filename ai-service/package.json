@@ -1,0 +1,25 @@
+{
+  "name": "lumina-ai-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Локальный TypeScript-сервис Lumina для удаления фона с помощью Transformers.js (RMBG-1.4 / MODNet)",
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/server.js",
+    "dev": "tsx watch src/server.ts",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "3.8.1",
+    "sharp": "^0.34.2"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.3",
+    "typescript": "^5.8.2"
+  }
+}
